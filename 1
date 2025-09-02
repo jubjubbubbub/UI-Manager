@@ -1,0 +1,11 @@
+public class UIManager : MonoBehaviour {
+    public GameObject potionLabPanel;
+    public GameObject comicTrackerPanel;
+    public GameObject loreCodexPanel;
+
+    public void ShowPanel(string panelName) {
+        potionLabPanel.SetActive(panelName == "PotionLab");
+        comicTrackerPanel.SetActive(panelName == "ComicTracker");
+        loreCodexPanel.SetActive(panelName == "LoreCodex");
+    }
+}
